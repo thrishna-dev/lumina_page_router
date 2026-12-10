@@ -1,0 +1,253 @@
+/* Navigation Bar */
+
+.lumina-navbar {
+  background-color: var(--white);
+  padding: 18px 35px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 25px;
+
+  border-bottom: 1px solid var(--light-rose);
+}
+
+.lumina-logo {
+  color: var(--dark-brown);
+  font-size: 28px;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.lumina-logo span {
+  color: var(--dust-rose);
+}
+
+
+.lumina-nav-links {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+
+.lumina-nav-links .nav-link {
+  color: var(--dark-brown);
+  font-size: 16px;
+  font-weight: bold;
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+.lumina-nav-links .nav-link:hover {
+  color: var(--dust-rose);
+}
+
+/* Active Page Color */
+
+.lumina-nav-links .nav-link.active {
+  color: var(--dust-rose);
+}
+
+
+.lumina-search {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.lumina-search input {
+  width: 180px;
+  padding: 9px 12px;
+
+  border: 1px solid var(--light-rose);
+  border-radius: 20px;
+
+  outline: none;
+  background-color: var(--cream);
+}
+
+.lumina-search input:focus {
+  border-color: var(--dust-rose);
+}
+
+.lumina-search button {
+  background-color: var(--dust-rose);
+  color: var(--white);
+
+  border: none;
+  border-radius: 20px;
+
+  padding: 9px 16px;
+}
+
+.lumina-search button:hover {
+  background-color: var(--dark-brown);
+}
+
+
+@media (max-width: 900px) {
+  .lumina-navbar {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .lumina-nav-links {
+    gap: 18px;
+  }
+
+  .lumina-search {
+    width: 100%;
+    justify-content: center;
+  }
+}
+
+@media (max-width: 480px) {
+  .lumina-navbar {
+    padding: 15px;
+  }
+
+  .lumina-nav-links {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+  }
+
+  .lumina-search input {
+    width: 150px;
+  }
+}
+
+.navbar-cart {
+    position: relative;
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    color: var(--dark-brown);
+    font-size: 22px;
+    margin-left: 15px;
+}
+
+.cart-icon {
+    font-size: 23px;
+}
+
+.cart-count {
+    position: absolute;
+    top: -9px;
+    right: -10px;
+    background-color: var(--dust-rose);
+    color: white;
+    font-size: 11px;
+    font-weight: bold;
+    min-width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.navbar-cart:hover {
+    color: var(--dust-rose);
+}
+
+.category-dropdown {
+    position: relative;
+}
+
+.category-button {
+    background: none;
+    border: none;
+    cursor: pointer;
+    font: inherit;
+}
+
+.category-dropdown-menu {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background-color: var(--cream);
+    min-width: 220px;
+    max-height: 350px;
+    overflow-y: auto;
+    z-index: 1000;
+    border: 1px solid #ead9d2;
+}
+
+.category-dropdown:hover .category-dropdown-menu {
+    display: block;
+}
+
+.category-dropdown-link {
+    display: block;
+    padding: 10px 15px;
+    color: var(--dark-brown);
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.category-dropdown-link:hover {
+    background-color: var(--dust-rose);
+    color: var(--dark-brown);
+}
+
+/* Search Container */
+.lumina-search-container {
+    position: relative;
+}
+
+/* Search Suggestions */
+.search-suggestions {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    min-width: 280px;
+    background-color: white;
+    border: 1px solid #ead9d2;
+    border-radius: 6px;
+    margin-top: 8px;
+    max-height: 350px;
+    overflow-y: auto;
+    z-index: 1000;
+}
+
+/* Individual Product */
+.search-suggestion-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 10px;
+    text-decoration: none;
+    color: var(--dark-brown);
+    border-bottom: 1px solid #f1e5e1;
+}
+
+.search-suggestion-item:hover {
+    background-color: #f9eeee;
+}
+
+.search-suggestion-item img {
+    width: 50px;
+    height: 50px;
+    object-fit: contain;
+}
+
+.suggestion-details p {
+    margin: 0 0 5px;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.suggestion-details span {
+    font-size: 13px;
+    color: #a66f70;
+}
+
+.no-search-results {
+    padding: 15px;
+    margin: 0;
+    color: #755f56;
+    font-size: 14px;
+}

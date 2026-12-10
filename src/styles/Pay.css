@@ -1,0 +1,252 @@
+.payment-page {
+    background-color: var(--cream);
+    min-height: 80vh;
+}
+
+.payment-heading {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.payment-heading h1 {
+    color: var(--dark-brown);
+    font-size: 36px;
+    font-weight: 700;
+}
+
+.payment-heading p {
+    color: #777;
+}
+
+.payment-methods,
+.payment-summary {
+    background-color: white;
+    padding: 30px;
+    border: 1px solid #ead9d2;
+    border-radius: 8px;
+}
+
+.payment-methods h3,
+.payment-summary h3 {
+    color: var(--dark-brown);
+    font-size: 22px;
+    margin-bottom: 25px;
+}
+
+.payment-option {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 17px;
+    margin-bottom: 12px;
+    border: 1px solid #ead9d2;
+    border-radius: 6px;
+    cursor: pointer;
+    color: var(--dark-brown);
+}
+
+.payment-option:hover {
+    background-color: var(--cream);
+}
+
+.payment-option input {
+    accent-color: #b77d83;
+    width: 17px;
+    height: 17px;
+}
+
+.payment-summary-row,
+.payment-total {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 18px;
+    color: var(--dark-brown);
+}
+
+.payment-total {
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.buy-now-button {
+    width: 100%;
+    padding: 13px;
+    margin-top: 15px;
+    background-color: var(--dust-rose);
+    color: var(--dark-brown);
+    border: none;
+    border-radius: 5px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.buy-now-button:hover {
+    background-color: #d8bcb5;
+}
+
+.buy-now-button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.back-to-cart {
+    display: block;
+    text-align: center;
+    margin-top: 18px;
+    color: var(--dark-brown);
+    text-decoration: none;
+}
+
+.payment-container {
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+.payment-content {
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    gap: 30px;
+    margin-top: 30px;
+    align-items: start;
+}
+
+.payment-summary,
+.payment-methods {
+    background-color: var(--cream);
+    padding: 25px;
+    border-radius: 10px;
+}
+
+.payment-summary h2,
+.payment-methods h2 {
+    color: var(--dark-brown);
+    margin-bottom: 20px;
+}
+
+.payment-product {
+    display: flex;
+    gap: 18px;
+    padding: 15px 0;
+    border-bottom: 1px solid #dfd0c9;
+}
+
+.payment-product-image {
+    width: 90px;
+    height: 90px;
+    flex-shrink: 0;
+    background-color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.payment-product-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.payment-product-details h3 {
+    font-size: 16px;
+    color: var(--dark-brown);
+    margin-bottom: 6px;
+}
+
+.payment-product-details p {
+    font-size: 14px;
+    margin-bottom: 5px;
+    color: #755f56;
+}
+
+.payment-product-details strong {
+    color: var(--dark-brown);
+}
+
+.payment-total-details {
+    margin-top: 20px;
+}
+
+.payment-total-details div {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 12px;
+}
+
+.payment-grand-total {
+    border-top: 1px solid #dfd0c9;
+    padding-top: 15px;
+    font-size: 19px;
+    font-weight: bold;
+    color: var(--dark-brown);
+}
+
+@media (max-width: 768px) {
+    .payment-content {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Order Success Page */
+
+.order-success-page {
+    min-height: 70vh;
+    background-color: white;
+    padding: 50px 20px;
+}
+
+.order-success-container {
+    max-width: 750px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.order-success-container h1 {
+    color: #222;
+    font-size: 36px;
+    font-weight: 500;
+    margin-bottom: 35px;
+}
+
+.success-message {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    padding: 25px;
+    border-top: 1px solid #eee;
+    border-bottom: 1px solid #eee;
+}
+
+.success-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 25px;
+    height: 25px;
+    background-color: #35c982;
+    color: white;
+    border-radius: 50%;
+    font-size: 16px;
+}
+
+.success-message p {
+    margin: 0;
+    color: #333;
+    font-size: 15px;
+}
+
+.success-home-button {
+    display: inline-block;
+    margin-top: 30px;
+    padding: 12px 25px;
+    background-color: var(--dust-rose);
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+}
+
+.success-home-button:hover {
+    background-color: var(--dark-brown);
+    color: white;
+}

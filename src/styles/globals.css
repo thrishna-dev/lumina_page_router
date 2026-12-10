@@ -1,0 +1,715 @@
+@import "tailwindcss";
+
+:root {
+  --dust-rose: #c08081;
+  --light-rose: #f5e6e6;
+  --cream: #fffaf7;
+  --dark-brown: #3d2929;
+  --white: #ffffff;
+}
+ 
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: var(--cream);
+  color: var(--dark-brown);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+/* Homepage */
+
+.home-page {
+  background-color: var(--cream);
+}
+
+/* Hero Section */
+
+.hero-section {
+  background-color: var(--light-rose);
+  text-align: center;
+  padding: 100px 20px;
+}
+
+.hero-tag {
+  color: var(--dust-rose);
+  font-size: 13px;
+  letter-spacing: 2px;
+  margin-bottom: 20px;
+}
+
+.hero-section h1 {
+  font-size: 55px;
+  color: var(--dark-brown);
+  margin-bottom: 20px;
+  line-height: 1.2;
+}
+
+.hero-section h1 span {
+  color: var(--dust-rose);
+}
+
+.hero-description {
+  color: #806d6d;
+  font-size: 17px;
+  line-height: 1.8;
+  margin-bottom: 30px;
+}
+
+/* Explore Products Button */
+
+.hero-button {
+  display: inline-block;
+  background-color: var(--dust-rose);
+  color: var(--white);
+  padding: 14px 30px;
+  border-radius: 30px;
+  font-size: 15px;
+}
+
+.hero-button:hover {
+  background-color: var(--dark-brown);
+  color: var(--white);
+}
+
+/* Shop by Category */
+
+.category-section {
+  padding: 60px 30px;
+  text-align: center;
+  background-color: var(--cream);
+}
+
+.section-subtitle {
+  color: var(--dust-rose);
+  font-size: 13px;
+  letter-spacing: 2px;
+  margin-bottom: 10px;
+}
+
+.category-section h2,
+.benefits-section h2 {
+  color: var(--dark-brown);
+  font-size: 32px;
+  margin-bottom: 35px;
+}
+
+/* Category Cards */
+
+.category-grid {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: flex;
+  gap: 20px;
+}
+
+.category-card {
+  flex: 1;
+  background-color: var(--light-rose);
+  padding: 35px 15px;
+  border-radius: 15px;
+  border: 1px solid #edd4d4;
+}
+
+.category-card h3 {
+  color: var(--dark-brown);
+  font-size: 18px;
+  margin: 0;
+}
+
+.category-card:hover {
+  background-color: #efdada;
+}
+
+/* Benefits Section */
+
+.benefits-section {
+  background-color: var(--white);
+  padding: 60px 30px;
+  text-align: center;
+}
+
+/* Benefits Cards */
+
+.benefits-grid {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: flex;
+  gap: 25px;
+}
+
+.benefit-card {
+  flex: 1;
+  background-color: var(--cream);
+  padding: 30px;
+  border: 1px solid var(--light-rose);
+  border-radius: 15px;
+}
+
+.benefit-card h3 {
+  color: var(--dark-brown);
+  margin-bottom: 15px;
+}
+
+.benefit-card p {
+  color: #806d6d;
+  line-height: 1.7;
+}
+
+/* Mobile Design */
+
+@media (max-width: 768px) {
+  .hero-section {
+    padding: 70px 20px;
+  }
+
+  .hero-section h1 {
+    font-size: 38px;
+  }
+
+  .category-grid {
+    flex-wrap: wrap;
+  }
+
+  .category-card {
+    min-width: 130px;
+  }
+
+  .benefits-grid {
+    flex-direction: column;
+  }
+}
+/* Special Offers Section */
+
+.offer-section {
+  text-align: center;
+  padding: 50px 25px;
+}
+
+.offer-section h2 {
+  color: var(--dark-brown);
+  margin-bottom: 40px;
+}
+
+/* Offer Grid */
+
+.offer-grid {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 25px;
+}
+
+/* Clickable Cards */
+
+.offer-card-link {
+  display: block;
+  text-decoration: none;
+  color: inherit;
+  min-width: 0;
+}
+
+.offer-card-link:hover {
+  color: inherit;
+}
+
+/* Offer Card */
+
+.offer-card {
+  width: 100%;
+  height: 300px;
+  background-color: var(--white);
+  border-radius: 15px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.offer-card:hover {
+  transform: translateY(-5px);
+}
+
+/* Offer Image */
+
+.offer-image {
+  position: relative;
+  width: 100%;
+  height: 230px;
+  background-color: #ead9d2;
+  overflow: hidden;
+  flex-shrink: 0;
+}
+
+.offer-image img {
+  object-fit: contain !important;
+  padding: 12px 15px 60px;
+  box-sizing: border-box;
+}
+
+/* Discount Label */
+
+.offer-discount {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 55px;
+  background-color: var(--dark-brown);
+  color: var(--white);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: bold;
+  font-size: 16px;
+}
+
+/* Category Name */
+
+.offer-card h3 {
+  color: var(--dark-brown);
+  font-size: 18px;
+  flex-grow: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0;
+}
+
+/* Responsive Design */
+
+@media (max-width: 768px) {
+  .offer-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 480px) {
+  .offer-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Footer */
+
+.lumina-footer {
+  background-color: var(--light-rose);
+  padding: 50px 0 20px;
+  margin-top: auto;
+}
+
+.footer-logo {
+  font-size: 28px;
+  font-weight: bold;
+  color: var(--dark-brown);
+  margin-bottom: 15px;
+}
+
+.footer-logo span {
+  color: var(--dust-rose);
+}
+
+.footer-heading {
+  color: var(--dark-brown);
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+.footer-text {
+  color: #806d6d;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.footer-links li {
+  margin-bottom: 10px;
+}
+
+.footer-links a {
+  color: #806d6d;
+  font-size: 14px;
+}
+
+.footer-links a:hover {
+  color: var(--dust-rose);
+}
+
+.footer-divider {
+  border-color: var(--dust-rose);
+  margin: 25px 0;
+}
+
+/* About Page */
+
+.about-page {
+  background-color: var(--cream);
+}
+
+.about-hero {
+  background-color: #EAD9D2;
+  text-align: center;
+  padding: 80px 20px;
+}
+
+.about-hero h1 {
+  color: var(--dark-brown);
+  font-size: 48px;
+  margin-bottom: 20px;
+}
+
+.about-hero h1 span {
+  color: var(--dust-rose);
+}
+
+.about-intro {
+  color: var(--dust-rose);
+  font-size: 20px;
+  margin-bottom: 20px;
+}
+
+.about-description {
+  max-width: 700px;
+  margin: 0 auto;
+  color: #806d6d;
+  line-height: 1.8;
+  font-size: 16px;
+}
+
+.about-info {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 70px 30px;
+  display: flex;
+  gap: 30px;
+}
+
+.about-info-box {
+  flex: 1;
+  background-color: var(--white);
+  padding: 35px;
+  border-radius: 15px;
+  border: 1px solid var(--light-rose);
+}
+
+.about-info-box h2 {
+  color: var(--dark-brown);
+  font-size: 25px;
+  margin-bottom: 20px;
+}
+
+.about-info-box p {
+  color: #806d6d;
+  line-height: 1.8;
+}
+
+.about-benefits {
+  background-color: var(--light-rose);
+  padding: 70px 30px;
+  text-align: center;
+}
+
+.about-benefits h2 {
+  color: var(--dark-brown);
+  font-size: 32px;
+  margin-bottom: 35px;
+}
+
+.about-benefits-grid {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: flex;
+  gap: 25px;
+}
+
+.about-benefit-card {
+  flex: 1;
+  background-color: var(--cream);
+  padding: 30px;
+  border-radius: 15px;
+}
+
+.about-benefit-card h3 {
+  color: var(--dark-brown);
+  font-size: 20px;
+  margin-bottom: 15px;
+}
+
+.about-benefit-card p {
+  color: #806d6d;
+  line-height: 1.7;
+}
+
+.about-closing {
+  text-align: center;
+  padding: 70px 20px;
+  background-color: var(--cream);
+}
+
+.about-closing h2 {
+  color: var(--dark-brown);
+  font-size: 36px;
+  line-height: 1.4;
+  margin-bottom: 20px;
+}
+
+.about-closing h2 span {
+  color: var(--dust-rose);
+}
+
+.about-closing p {
+  color: #806d6d;
+  margin-bottom: 25px;
+}
+
+.about-shop-button {
+  display: inline-block;
+  background-color: var(--dust-rose);
+  color: var(--white);
+  padding: 13px 30px;
+  border-radius: 30px;
+}
+
+.about-shop-button:hover {
+  background-color: var(--dark-brown);
+  color: var(--white);
+}
+
+@media (max-width: 768px) {
+  .about-hero h1 {
+    font-size: 36px;
+  }
+
+  .about-info {
+    flex-direction: column;
+  }
+
+  .about-benefits-grid {
+    flex-direction: column;
+  }
+}
+
+/* Contact Page */
+
+.contact-page {
+  background-color: var(--cream);
+}
+
+/* Contact Hero */
+
+.contact-hero {
+  background-color: #EAD9D2;
+  text-align: center;
+  padding: 65px 20px;
+}
+
+.contact-hero h1 {
+  color: var(--dark-brown);
+  font-size: 42px;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+.contact-hero p:last-child {
+  color: #806d6d;
+  font-size: 17px;
+  line-height: 1.7;
+}
+
+/* Main Contact Section */
+
+.contact-main {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 70px 30px;
+
+  display: flex;
+  gap: 40px;
+  align-items: flex-start;
+}
+
+/* Contact Form */
+
+.contact-form-section {
+  flex: 1.5;
+  background-color: var(--white);
+  padding: 35px;
+  border: 1px solid var(--light-rose);
+  border-radius: 15px;
+}
+
+.contact-form-section h2 {
+  color: var(--dark-brown);
+  font-size: 28px;
+  margin-bottom: 15px;
+}
+
+.contact-description {
+  color: #806d6d;
+  line-height: 1.7;
+  margin-bottom: 25px;
+}
+
+.contact-form-group {
+  margin-bottom: 20px;
+}
+
+.contact-form-group label {
+  display: block;
+  color: var(--dark-brown);
+  font-weight: bold;
+  margin-bottom: 8px;
+}
+
+.contact-form-group input,
+.contact-form-group textarea {
+  width: 100%;
+  padding: 12px 15px;
+
+  border: 1px solid #e5d5d5;
+  border-radius: 8px;
+
+  background-color: var(--cream);
+  color: var(--dark-brown);
+
+  font-size: 15px;
+  outline: none;
+}
+
+.contact-form-group input:focus,
+.contact-form-group textarea:focus {
+  border-color: var(--dust-rose);
+}
+
+.contact-form-group textarea {
+  resize: vertical;
+}
+
+/* Send Message Button */
+
+.contact-submit-button {
+  width: 100%;
+  background-color: var(--dust-rose);
+  color: var(--white);
+
+  border: none;
+  border-radius: 25px;
+
+  padding: 13px;
+  font-size: 16px;
+  font-weight: bold;
+}
+
+.contact-submit-button:hover {
+  background-color: var(--dark-brown);
+}
+
+/* Contact Information */
+
+.contact-info-section {
+  flex: 1;
+}
+
+.contact-info-intro {
+  margin-bottom: 25px;
+}
+
+.contact-info-intro h2 {
+  color: var(--dark-brown);
+  font-size: 28px;
+  margin-bottom: 15px;
+}
+
+.contact-info-intro p {
+  color: #806d6d;
+  line-height: 1.7;
+}
+
+/* Contact Info Cards */
+
+.contact-info-card {
+  background-color: #EAD9D2;
+  padding: 20px 25px;
+  border-radius: 12px;
+  margin-bottom: 15px;
+}
+
+.contact-info-card h3 {
+  color: var(--dark-brown);
+  font-size: 18px;
+  margin-bottom: 8px;
+}
+
+.contact-info-card p {
+  color: #806d6d;
+  margin-bottom: 0;
+}
+
+/* Contact Message */
+
+.contact-message {
+  background-color: var(--light-rose);
+  padding: 25px;
+  border-radius: 12px;
+  margin-top: 25px;
+}
+
+.contact-message h3 {
+  color: var(--dark-brown);
+  font-size: 20px;
+  margin-bottom: 12px;
+}
+
+.contact-message p {
+  color: #806d6d;
+  line-height: 1.7;
+  margin-bottom: 0;
+}
+
+/* Mobile Design */
+
+@media (max-width: 768px) {
+  .contact-hero h1 {
+    font-size: 34px;
+  }
+
+  .contact-main {
+    flex-direction: column;
+    padding: 40px 20px;
+  }
+
+  .contact-form-section,
+  .contact-info-section {
+    width: 100%;
+  }
+
+  .contact-form-section {
+    padding: 25px;
+  }
+}
+
+.cart-button-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.cart-success-message {
+    color: #477a50;
+    font-size: 13px;
+    margin-top: 8px;
+    font-weight: 500;
+}
